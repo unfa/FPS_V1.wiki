@@ -6,37 +6,49 @@ Here's a core dump of some cool ideas:
 > I've added a sun to the sky, matching the sunlamp. So it loooks more coherent now. I kinda like the atmosphere of this place. I think I could write a story and make a level starting eactly here.(edited)
 > The smoke is from a hard landing you've made on an alient planet.
 > Or infected human colony.
+> 
 > CombustibleLemonade - Today at 1:09 AM
 > Ooh, zombies!
+> 
 > unfa - Today at 1:09 AM
 > Hmm. I thouhgt about dead people and aliens rahter.
 > But some zombies could make sense too!
 > Or brainwashed, tortured humans that were partially tunred into a weapon.
+> 
 > CombustibleLemonade - Today at 1:09 AM
 > HEADCRAB ZOMBIES
+> 
 > unfa - Today at 1:09 AM
 > :smile:
 CombustibleLemonade - Today at 1:10 AM
 Is there a reason why the crates hurt?
+> 
 unfa - Today at 1:10 AM
 No. it's just to test the healthbar :smile:
 it'll be removed once there are enemies.
 Or I could add some spikes instead.
 Ooh, bloody spikes on walls!
+> 
 CombustibleLemonade - Today at 1:11 AM
 Ooh, you could add lava
+> 
 unfa - Today at 1:11 AM
 Oh yeah! And green poisonous slime too!
 And exploding barrels - all the cliches! :smile:
+> 
 CombustibleLemonade - Today at 1:11 AM
 Radioactive sludge
+> 
 unfa - Today at 1:11 AM
 YES!
+> 
 CombustibleLemonade - Today at 1:11 AM
 With a geiger counter noise
+> 
 unfa - Today at 1:11 AM
 With radioactivity signs above them.
 Yes!
+> 
 CombustibleLemonade - Today at 1:12 AM
 Not above them
 Have barrels float in them
