@@ -158,41 +158,7 @@ With radioactive signs on them
 > CombustibleLemonade - Today at 1:24 AM
 > But, that data was just fed into the smokesim
 > I'm talking about the smokesim itself
-> unfa - Today at 1:24 AM
-> tea must be served wait a sec
-> CombustibleLemonade - Today at 1:25 AM
-> BEWARE OF MINT TEA
-> https://www.reddit.com/r/surrealmemes/
-> reddit
-> r/surrealmemes
 
-
-> unfa - Today at 1:30 AM
-> Dargh!
-> CombustibleLemonade - Today at 1:32 AM
-> I think I'm going to sleep now
-> I really like how the game is coming along!
-> unfa - Today at 1:33 AM
-> Me too!
-> I'll do one more push and go to sleep also.
-> I am staying so late jsut becaie I took a day off tomorrow to visit my grandma in the hospital and work on Zyn-Fusion manual.
-> Yay! We have tons of cool ideas :smile:
-> CombustibleLemonade - Today at 1:34 AM
-> What happened to your grandma?
-> unfa - Today at 1:34 AM
-> I guess it'd be hard for me to now forget and go to sleep.
-> She had a major surgery (6 hours) because of some health condition she was suffering frrom for more than a year now.
-> She needed a blood donation, and now she's recovering in the hospital still.(edited)
-> CombustibleLemonade - Today at 1:36 AM
-> That sounds serious! "beterschap"!
-> I don't know a good translation of that word
-> The closest it gets is "get well soon"
-> But, I hope you get what I mean
-> unfa - Today at 1:38 AM
-> I do, thanks :smiley:
-> Good nigth!
-> CombustibleLemonade - Today at 1:39 AM
-> Good night!
 > unfa - Today at 5:42 PM
 > I fixed the normalmap - pushed!
 > CombustibleLemonade - Today at 5:42 PM
