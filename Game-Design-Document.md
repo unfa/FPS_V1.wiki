@@ -1,4 +1,5 @@
 Here's a core dump of some cool ideas:
+A Discord conversation between `unfa` and `Combustible Lemonade` from the night of 2018-06-20:
 
 > unfa - Today at 1:05 AM
 > Yeah, I also read a bit about reflection probes and I've set up one of these - I think they work pretty nice.
